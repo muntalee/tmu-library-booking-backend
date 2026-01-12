@@ -48,3 +48,20 @@ keyfile-*.json
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local env files
+.local.env.json
+.local.env.*.json
+.env.local
+.env.*.local
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+
+# logs
+booking_bot.log
